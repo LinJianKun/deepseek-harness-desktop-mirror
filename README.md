@@ -62,6 +62,7 @@ gh auth refresh -h github.com -s workflow
 <!-- VERSION_TABLE_START -->
 | 版本 | 发布日期 | 校验值 | 详情 |
 | --- | --- | --- | --- |
+| `0.2.3-alpha.3` | 2026-11-28 | [SHA-256](#023-alpha3) | [Release](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/tag/v0.2.3-alpha.3) |
 | `0.2.3-alpha.2` | 2026-11-22 | [SHA-256](#023-alpha2) | [Release](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/tag/v0.2.3-alpha.2) |
 | `0.2.2-rc.5` | 2026-11-18 | [SHA-256](#022-rc5) | [Release](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/tag/v0.2.2-rc.5) |
 | `0.2.2-rc.3` | 2026-11-13 | [SHA-256](#022-rc3) | [Release](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/tag/v0.2.2-rc.3) |
@@ -82,6 +83,23 @@ gh auth refresh -h github.com -s workflow
 ## 各版本校验值
 
 <!-- VERSION_DETAILS_START -->
+<a id="023-alpha3"></a>
+
+### 0.2.3-alpha.3
+
+发布日期：2026-11-28
+
+```
+SHA-256
+bcdd9637afe233a4fd211e973e3c624f10a341269ff36fb3a9d01f804d4c839a  deepseek-harness-0.2.3-alpha.3-mac-arm64.dmg
+2a8c7499a35be3b98f3817e25d1a558ddeeaa43e6b3f7fb28cca201acce64df5  deepseek-harness-0.2.3-alpha.3-win-x64.exe
+```
+
+| 文件 | 平台 | 大小 | 下载 |
+| --- | --- | --- | --- |
+| `deepseek-harness-0.2.3-alpha.3-mac-arm64.dmg` | macOS 13+ Apple Silicon | 267 MB | [下载](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/download/v0.2.3-alpha.3/deepseek-harness-0.2.3-alpha.3-mac-arm64.dmg) |
+| `deepseek-harness-0.2.3-alpha.3-win-x64.exe` | Windows 10/11 x64 | 313 MB | [下载](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/download/v0.2.3-alpha.3/deepseek-harness-0.2.3-alpha.3-win-x64.exe) |
+
 <a id="023-alpha2"></a>
 
 ### 0.2.3-alpha.2
@@ -96,8 +114,8 @@ SHA-256
 
 | 文件 | 平台 | 大小 | 下载 |
 | --- | --- | --- | --- |
-| `deepseek-harness-0.2.3-alpha.2-mac-arm64.dmg` | macOS 13+ Apple Silicon | 266 MB | [下载](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/download/v0.2.3-alpha.2/deepseek-harness-0.2.3-alpha.2-mac-arm64.dmg) |
-| `deepseek-harness-0.2.3-alpha.2-win-x64.exe` | Windows 10/11 x64 | 287 MB | [下载](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/download/v0.2.3-alpha.2/deepseek-harness-0.2.3-alpha.2-win-x64.exe) |
+| `deepseek-harness-0.2.3-alpha.2-mac-arm64.dmg` | macOS 13+ Apple Silicon | — | [下载](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/download/v0.2.3-alpha.2/deepseek-harness-0.2.3-alpha.2-mac-arm64.dmg) |
+| `deepseek-harness-0.2.3-alpha.2-win-x64.exe` | Windows 10/11 x64 | — | [下载](https://github.com/LinJianKun/deepseek-harness-desktop-mirror/releases/download/v0.2.3-alpha.2/deepseek-harness-0.2.3-alpha.2-win-x64.exe) |
 
 <a id="022-rc5"></a>
 
